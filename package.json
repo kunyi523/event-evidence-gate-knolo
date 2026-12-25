@@ -1,0 +1,1 @@
+{"name":"event-freshness-pack-prototype","version":"0.0.1","private":true,"type":"module","dependencies":{"@knolo/box":"^0.1.4","@knolo/cli":"^6.2.13","@knolo/mcp":"^0.2.6"}}

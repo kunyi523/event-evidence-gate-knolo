@@ -1,0 +1,11 @@
+test_exact_identity_and_receive_time (test_event_gate.TestEvidenceGate.test_exact_identity_and_receive_time) ... ok
+test_future_rejected (test_event_gate.TestEvidenceGate.test_future_rejected) ... ok
+test_missing_identity_rejected (test_event_gate.TestEvidenceGate.test_missing_identity_rejected) ... ok
+test_rejected_old_event (test_event_gate.TestEvidenceGate.test_rejected_old_event) ... ok
+test_repeat_does_not_extend (test_event_gate.TestEvidenceGate.test_repeat_does_not_extend) ... ok
+test_small_clock_skew_does_not_extend (test_event_gate.TestEvidenceGate.test_small_clock_skew_does_not_extend) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
